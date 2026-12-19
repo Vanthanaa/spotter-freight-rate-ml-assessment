@@ -20,7 +20,7 @@ Spotter/
 ├── outputs/
 │   ├── eda/               # EDA summary JSON & diagnostic plots
 │   ├── metrics/           # CV fold metrics, model comparison tables & diagnostic charts
-│   └── models/            # Persisted CatBoost models (.cbm), DataCleaner (.joblib) & metadata
+│   └── models/             # Generated locally; model artifacts are not uploaded
 ├── scorer_results/
 │   └── candidate_december.png
 ├── train-test.csv                       # Original labeled development data (48,000 rows, Jan–Oct 2025)
@@ -32,6 +32,7 @@ Spotter/
 ├── december_predictions.csv             # Generated 31 fixed-lane December predictions
 ├── Spotter_Freight_Rate_Assessment_Report.pdf  # Final PDF technical report
 ├── requirements.txt
+├── .gitignore
 └── readme.md
 ```
 
