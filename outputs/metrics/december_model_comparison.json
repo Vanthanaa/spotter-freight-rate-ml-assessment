@@ -1,0 +1,243 @@
+{
+  "december_model": {
+    "model": "CatBoost_December_Schema",
+    "n_features": 42,
+    "feature_note": "Strictly excludes market_index, daily_market_index, mi_load_deviation, and quote_signal",
+    "cv_mean_clean_mae": 58.903789327455534,
+    "cv_mean_clean_rmse": 84.22600002447084,
+    "cv_mean_clean_mape_pct": 2.4387084833741075,
+    "cv_mean_clean_r2": 0.9957153518401496,
+    "cv_mean_unfiltered_mae": 114.45810160233482,
+    "cv_mean_unfiltered_rmse": 643.6617256846724,
+    "oof_clean_mae": 59.06830343062644,
+    "oof_clean_rmse": 91.1296402741806,
+    "oof_clean_r2": 0.9955956848972788,
+    "oof_unfiltered_mae": 114.63131959652867,
+    "oof_unfiltered_rmse": 644.9218379887315,
+    "holdout_clean_mae": 42.05942387667648,
+    "holdout_clean_rmse": 61.30392571308532,
+    "holdout_clean_mape_pct": 1.8014723130371817,
+    "holdout_clean_r2": 0.9980129070348686,
+    "holdout_unfiltered_mae": 98.10238337861385,
+    "holdout_unfiltered_rmse": 631.6567639694933
+  },
+  "full_feature_catboost_reference": {
+    "model": "CatBoost",
+    "cv_mean_clean_mae": 55.109059728830786,
+    "cv_mean_clean_rmse": 79.99734591740965,
+    "cv_mean_clean_mape_pct": 2.2842583051308134,
+    "cv_mean_clean_r2": 0.9964033958273999,
+    "cv_mean_unfiltered_mae": 110.71548388639997,
+    "cv_mean_unfiltered_rmse": 643.5743457733166,
+    "oof_clean_mae": 55.1464445003244,
+    "oof_clean_rmse": 83.12374637870407,
+    "oof_clean_r2": 0.996335545885416,
+    "oof_unfiltered_mae": 110.77321052866934,
+    "oof_unfiltered_rmse": 644.5999284990733,
+    "holdout_clean_mae": 66.02338700461455,
+    "holdout_clean_rmse": 91.75667767323553,
+    "holdout_clean_mape_pct": 2.7340569987217265,
+    "holdout_clean_r2": 0.9955483913897389,
+    "holdout_unfiltered_mae": 121.7285635721106,
+    "holdout_unfiltered_rmse": 638.0711495524382,
+    "n_features": 45,
+    "feature_note": "Full validation schema (includes market_index features; excludes quote_signal)"
+  },
+  "comparison_note": "Feature sets differ: CatBoost (full schema) uses 45 features including market_index, daily_market_index, and mi_load_deviation, whereas CatBoost_December_Schema uses 42 features strictly derivable from december-chart-inputs.csv and static training city coordinates.",
+  "expanding_cv_folds": [
+    "2025-06",
+    "2025-07",
+    "2025-08",
+    "2025-09",
+    "2025-10"
+  ],
+  "per_fold_metrics": [
+    {
+      "model": "CatBoost_December_Schema",
+      "val_month": "2025-06",
+      "clean_mae": 99.2435097045294,
+      "clean_rmse": 138.5662945485831,
+      "clean_mape_pct": 3.9333898336243975,
+      "clean_r2": 0.9905369887330921,
+      "unfiltered_mae": 161.36737035504268,
+      "unfiltered_rmse": 717.2892374983534,
+      "unfiltered_r2": 0.800654744605156
+    },
+    {
+      "model": "CatBoost_December_Schema",
+      "val_month": "2025-07",
+      "clean_mae": 78.56054865573368,
+      "clean_rmse": 110.30720805193668,
+      "clean_mape_pct": 3.2956255687852627,
+      "clean_r2": 0.9934129540139756,
+      "unfiltered_mae": 132.12015504647542,
+      "unfiltered_rmse": 628.1727852890427,
+      "unfiltered_r2": 0.8257365188693777
+    },
+    {
+      "model": "CatBoost_December_Schema",
+      "val_month": "2025-08",
+      "clean_mae": 35.320160288509335,
+      "clean_rmse": 51.62048113360633,
+      "clean_mape_pct": 1.4998708505569223,
+      "clean_r2": 0.998485456530036,
+      "unfiltered_mae": 85.47047970075056,
+      "unfiltered_rmse": 612.4808680314056,
+      "unfiltered_r2": 0.8275336979770899
+    },
+    {
+      "model": "CatBoost_December_Schema",
+      "val_month": "2025-09",
+      "clean_mae": 43.106380554105215,
+      "clean_rmse": 64.31272018040376,
+      "clean_mape_pct": 1.8215618650340277,
+      "clean_r2": 0.9978378200963837,
+      "unfiltered_mae": 94.40346199838636,
+      "unfiltered_rmse": 613.8059044510297,
+      "unfiltered_r2": 0.8376398869958928
+    },
+    {
+      "model": "CatBoost_December_Schema",
+      "val_month": "2025-10",
+      "clean_mae": 38.28834743440005,
+      "clean_rmse": 56.323296207824335,
+      "clean_mape_pct": 1.6430942988699269,
+      "clean_r2": 0.9983035398272608,
+      "unfiltered_mae": 98.92904091101904,
+      "unfiltered_rmse": 646.5598331535307,
+      "unfiltered_r2": 0.8210818357344779
+    }
+  ],
+  "december_curve_preview": {
+    "min_predicted_rate": 789.7259132714632,
+    "max_predicted_rate": 816.4188764936656,
+    "mean_predicted_rate": 802.0166676334742,
+    "median_predicted_rate": 803.1520826740253,
+    "daily_preview": [
+      {
+        "date": "2025-12-01",
+        "predicted_rate": 805.16
+      },
+      {
+        "date": "2025-12-02",
+        "predicted_rate": 810.77
+      },
+      {
+        "date": "2025-12-03",
+        "predicted_rate": 815.92
+      },
+      {
+        "date": "2025-12-04",
+        "predicted_rate": 816.42
+      },
+      {
+        "date": "2025-12-05",
+        "predicted_rate": 811.61
+      },
+      {
+        "date": "2025-12-06",
+        "predicted_rate": 803.27
+      },
+      {
+        "date": "2025-12-07",
+        "predicted_rate": 797.62
+      },
+      {
+        "date": "2025-12-08",
+        "predicted_rate": 798.5
+      },
+      {
+        "date": "2025-12-09",
+        "predicted_rate": 804.67
+      },
+      {
+        "date": "2025-12-10",
+        "predicted_rate": 811.39
+      },
+      {
+        "date": "2025-12-11",
+        "predicted_rate": 813.75
+      },
+      {
+        "date": "2025-12-12",
+        "predicted_rate": 808.41
+      },
+      {
+        "date": "2025-12-13",
+        "predicted_rate": 800.92
+      },
+      {
+        "date": "2025-12-14",
+        "predicted_rate": 795.27
+      },
+      {
+        "date": "2025-12-15",
+        "predicted_rate": 796.98
+      },
+      {
+        "date": "2025-12-16",
+        "predicted_rate": 801.62
+      },
+      {
+        "date": "2025-12-17",
+        "predicted_rate": 808.39
+      },
+      {
+        "date": "2025-12-18",
+        "predicted_rate": 808.17
+      },
+      {
+        "date": "2025-12-19",
+        "predicted_rate": 803.27
+      },
+      {
+        "date": "2025-12-20",
+        "predicted_rate": 795.89
+      },
+      {
+        "date": "2025-12-21",
+        "predicted_rate": 790.45
+      },
+      {
+        "date": "2025-12-22",
+        "predicted_rate": 793.05
+      },
+      {
+        "date": "2025-12-23",
+        "predicted_rate": 797.87
+      },
+      {
+        "date": "2025-12-24",
+        "predicted_rate": 804.25
+      },
+      {
+        "date": "2025-12-25",
+        "predicted_rate": 806.51
+      },
+      {
+        "date": "2025-12-26",
+        "predicted_rate": 803.15
+      },
+      {
+        "date": "2025-12-27",
+        "predicted_rate": 795.67
+      },
+      {
+        "date": "2025-12-28",
+        "predicted_rate": 790.05
+      },
+      {
+        "date": "2025-12-29",
+        "predicted_rate": 791.4
+      },
+      {
+        "date": "2025-12-30",
+        "predicted_rate": 789.73
+      },
+      {
+        "date": "2025-12-31",
+        "predicted_rate": 792.41
+      }
+    ]
+  }
+}

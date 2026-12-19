@@ -1,0 +1,11 @@
+catboost>=1.2,<2
+joblib>=1.4,<2
+lightgbm>=4.5,<5
+matplotlib>=3.8,<4
+numpy>=1.26,<3
+pandas>=2.0,<3
+pillow>=10.0,<14
+reportlab>=4.0,<6
+scikit-learn>=1.5,<2
+seaborn>=0.13,<1
+xgboost>=2.1,<4
